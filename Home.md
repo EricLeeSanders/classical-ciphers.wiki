@@ -1,3 +1,4 @@
+##Classical Cipher Wiki
 The Classical Cipher program encrypts and decrypts for the following ciphers:
 * Shift
 * Affine
