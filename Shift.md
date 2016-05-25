@@ -15,7 +15,7 @@ Encrypted:
 #### Auto Decryption
 Because the shift cipher is so simple, it can be easily cracked. One way to do it is to just shift by all 26 possibilities and look at the decrypted text. A human can easily determine if the decrypted is English.
 
-The Classical Cipher program uses frequency analysis to determine what the decrypted text is. It does this by shifting the encrypted text by all 26 possibilities and comparing the shift to English. Each letter in the alphabet has a frequency of how often it is used. For example, in english the letter E has a frequency of 12.702 %. The Classical Cipher program also determines how many times each letter in the encrypted text is used. For example, if the letter G in the encrypted text has a frequency of 12.6 %, there is a good chance that in plain text the letter G is E. Therefore, you can shift your encrypted text down by 2. 
+The Classical Cipher program uses frequency analysis to determine what the shift should be to go from encrypted text to plain text. It does this by shifting the encrypted text by all 26 possibilities and comparing the shift to English. Each letter in the alphabet has a frequency of how often it is used. For example, in English the letter E has a frequency of 12.702 %. The Classical Cipher program determines how many times each letter in the encrypted text is used. For example, if the letter G in the encrypted text has a frequency of 12.6 %, there is a good chance that the encrypted letter G is actually E in plain text. Therefore, you can shift your encrypted text down by 2. 
 
 The shift auto decryption is extremely efficient. Here is an example of the output  
 ```
