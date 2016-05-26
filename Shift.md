@@ -1,7 +1,5 @@
 ## Shift Cipher
-The program can encrypt, decrypt and auto decrypt using the shift cipher. 
 
-#### Encryption
 Shift cipher is a very simple cipher that encrypts the plain text by shifting each letter in the text by a given integer amount 1-26. For example, the letter A shifted by 3 is encrypted as D. The letter Z would be encrypted C because we wrap back to A.
 
 Here is a longer example using a shift amount of 19.  
