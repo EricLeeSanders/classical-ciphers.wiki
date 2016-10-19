@@ -3,3 +3,4 @@
 * **[[Design]]**
 * **Ciphers**
     * [[Shift]]
+    * [[Affine]]
