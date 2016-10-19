@@ -11,10 +11,8 @@ Decryption function:
 
 Example of Affine cipher with A:11, B:5
 
-Plain Text
-
+Plain Text:     
 `What's the wifi password?`
-
-Encrypted
-
+ 
+Encrypted:     
 `NEFGVGEXNPIPOFVVNDKM`
