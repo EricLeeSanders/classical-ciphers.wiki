@@ -1,5 +1,3 @@
-# Design
-
 ### Model View Presenter 
 I used a Model View Presenter design pattern for interaction between the view and the ciphers. The view sends user input interactions to the presenter, and the presenter decides what to do with the input. It can change the view and/or run a cipher. The view is comprised of various JPanels that can all interact directly with the CipherPresenter. The panels are contained within the CipherView. The CipherView realizes the ICipherView interface. The CipherPresenter communicates through the ICipherView. This abstraction allows for easier testing and more flexibility with changing views.
 
