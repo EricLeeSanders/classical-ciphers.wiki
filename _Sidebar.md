@@ -5,3 +5,4 @@
     * [[Shift]]
     * [[Affine]]
     * [[Substitution]]
+    * [[Vigenere]]
